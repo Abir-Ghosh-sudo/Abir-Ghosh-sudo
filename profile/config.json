@@ -1,0 +1,95 @@
+{
+  "username": "Abir-Ghosh-sudo",
+  "name": "ABIR",
+  "role": "AI & Backend Developer building intelligent software",
+  "location": "Kolkata, India",
+  "accent": "#E1141A",
+  "about": [
+    {
+      "message": "Building NEXORA — an offline-first AI developer platform",
+      "date": "now"
+    },
+    {
+      "message": "Learning ML, GenAI, RAG, agentic AI and evaluation",
+      "date": "this week"
+    },
+    {
+      "message": "Built and submitted a backend job-feed API assignment",
+      "date": "this month"
+    },
+    {
+      "message": "Started my B.Tech in Information Technology",
+      "date": "2025"
+    }
+  ],
+  "stack": [
+    "python",
+    "fastapi",
+    "django",
+    "pytorch",
+    "java",
+    "cpp",
+    "javascript",
+    "typescript",
+    "nextdotjs",
+    "postgresql",
+    "mongodb",
+    "redis",
+    "git",
+    "github",
+    "docker",
+    "linux"
+  ],
+  "projects": [
+    {
+      "name": "NEXORA",
+      "url": "https://github.com/Abir-Ghosh-sudo/NEXORA",
+      "description": "An open-source, offline-first AI developer platform and operating system.",
+      "language": "C++",
+      "tags": [
+        "AI Platform",
+        "Offline-first",
+        "Developer Tools"
+      ]
+    },
+    {
+      "name": "Z-yron",
+      "url": "https://github.com/Abir-Ghosh-sudo/Z-yron",
+      "description": "An open-source AI-powered cybersecurity assessment platform.",
+      "language": "Python",
+      "tags": [
+        "Cybersecurity",
+        "Multi-agent",
+        "AI"
+      ]
+    },
+    {
+      "name": "KrishiMitra-AI",
+      "url": "https://github.com/Abir-Ghosh-sudo/KrishiMitra-AI",
+      "description": "A WhatsApp-first AI assistant for practical, multilingual farmer advisory.",
+      "language": "Python",
+      "tags": [
+        "AgriTech",
+        "RAG",
+        "FastAPI"
+      ]
+    },
+    {
+      "name": "LATTOS-Enterprise-AI",
+      "url": "https://github.com/Abir-Ghosh-sudo/LATTOS-Enterprise-AI",
+      "description": "An enterprise knowledge assistant with document intelligence and approvals.",
+      "language": "Python",
+      "tags": [
+        "Enterprise AI",
+        "RAG",
+        "Knowledge"
+      ]
+    }
+  ],
+  "links": {
+    "instagram": "https://www.instagram.com/_abirghosh__/",
+    "github": "https://github.com/Abir-Ghosh-sudo",
+    "linkedin": "https://www.linkedin.com/in/abir-ghosh-b17755391/"
+  },
+  "avatarGrid": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABg0rQBAAAAAAAAAAAAgLRtkiRJAwAAAAAAAAAAk6RJiiRtkjYAAAAAAABgkiQliZRIkyQBAAAAADBJkiRJkiRJkiRpAAAAACBJkqQokSRJiSRJAwAAADBJSZQkiSRJkqQoAQAAADRJiZQkSSIpUSIlAQAAwCQpSZIkiSQlkSQlAgAAwCRJShJp2zZSiSRJAgAAwCRJUrSRJFu7SyJJAwAAwCQpkka2bW23XSJJAgAAwCRJ2ka2bWu7LSdJAgAAwCRJ28i2bW3bbikpAgAAwCRJI9u2rW3bdjtJAwAAACRJbNu2tm3btktJAwAAACaJbdu2bduSbdtJAAAAACCp5aaNbTlpI0lKAAAAALCs3CZpI7eNJEtJAAAAAAAN2zZJkshN29hJBQAAAACJHKVN48hRI9mNBAAAAECNHLdtM1eSbVuuBQAAAMChLUlytNe2tV2yBQAAAECibdt2tTvbts22BgAAAFCutt2Otk22bVu3BQAAAACSbVuureuSbO3aBQAAAIC2JMmRY8e2rd3aAAAAAIC2JUlyG1u7bdvWAAAAAAC0JMmSI8m2bdsCAAAAAACgJMmNJElybNsCAAAAAAAAJDltG0mSbNsCAAAAAAAAJLmNbNu2bVsAAAAAAAAAIEmSbd22bVsAAAAAAAAAIEmSG8m2bVsAAAAAAAAAAEmSHNm2LVkAAAAAAAAAAEiSbdu2JVsAAAAA"
+}
