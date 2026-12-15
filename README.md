@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=F0788D&center=true&vCenter=true&width=850&lines=AI+%26+Backend+Developer;Python+%7C+FastAPI+%7C+PyTorch;Exploring+LLMs%2C+RAG+%26+Agentic+AI;Building+open-source+projects" alt="Animated typing introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=F0788D&center=true&vCenter=true&width=850&lines=AI+%26+Backend+Developer;Python+%7C+FastAPI+%7C+PyTorch;Building+open-source+projects" alt="Animated typing introduction"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Abir--Ghosh--sudo-181717?style=flat-square&logo=github)](https://github.com/Abir-Ghosh-sudo)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/abir-ghosh-b17755391)
@@ -102,7 +102,7 @@ I enjoy exploring programming languages, developing projects, and continuously i
       <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Abir-Ghosh-sudo&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Most used programming languages" width="100%"/>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="https://gitshine.com/graph?username=Abir-Ghosh-sudo&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" height="270"/>
+      <img src="https://gitshine.com/graph?username=Abir-Ghosh-sudo&theme=tokyo-night&hide_border=true&area=true&height=270" alt="GitHub contribution activity graph" width="100%"/>
     </td>
   </tr>
 </table>
