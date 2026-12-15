@@ -94,10 +94,16 @@ Currently, I'm focused on expanding my knowledge, working on personal projects, 
 
 <div align="center">
 
-<img src="https://www.gitskins.com/api/section/stats?username=Abir-Ghosh-sudo&theme=cyber&style=aura" alt="Live GitHub stats" width="88%"/>
+<!-- Free GitHub statistics card -->
+<img src="https://github-readme-stats.vercel.app/api?username=Abir-Ghosh-sudo&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" width="49%"/>
 
-<img src="https://www.gitskins.com/api/section/heatmap?username=Abir-Ghosh-sudo&theme=divine&style=aura" alt="GitHub contribution heatmap" width="88%"/>
+<!-- Free contribution streak card -->
+<img src="https://streak-stats.demolab.com?user=Abir-Ghosh-sudo&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="49%"/>
 
+<!-- Free contribution activity graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abir-Ghosh-sudo&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="96%"/>
+
+<!-- Automatically generated contribution snake -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abir-Ghosh-sudo/Abir-Ghosh-sudo/output/github-contribution-grid-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abir-Ghosh-sudo/Abir-Ghosh-sudo/output/github-contribution-grid-snake.svg"/>
