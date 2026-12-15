@@ -43,8 +43,8 @@ await save('01-header',1280,420,(p)=>{
  let random='';for(let y=0;y<7;y++)for(let x=0;x<45;x++){const on=((x*13+y*7+x*y)%11)<5;random+=sq(650+x*12,105+y*12,8,on?p.squares[0]:p.squares[1],y*45+x);}
  const letters={A:['01110','10001','10001','11111','10001','10001','10001'],B:['11110','10001','10001','11110','10001','10001','11110'],I:['11111','00100','00100','00100','00100','00100','11111'],R:['11110','10001','10001','11110','10100','10010','10001']};
  let name='',idx=0;for(const ch of cfg.name.toUpperCase()){const rows=letters[ch]||letters.A;for(let y=0;y<7;y++)for(let x=0;x<5;x++){if(rows[y][x]==='1')name+=sq(700+idx*7*6+x*7,130+y*7,5,p.squares[4],idx*35+y*5+x,'tile',1);}idx++;}
- const role = cfg.role.length > 30 ? cfg.role.replace(/ building /i, "\\n") : cfg.role;
- const roleLines = role.split("\\n");
+ const role = cfg.role.length > 30 ? cfg.role.replace(/ building /i, "\n") : cfg.role;
+ const roleLines = role.split("\n");
  const roleSvg = roleLines.slice(0,2).map((line,i)=>`<text x="650" y="${roleLines.length>1?250+i*34:265}" class="title" font-size="${roleLines.length>1?22:26}">${esc(line)}</text>`).join("");
  return `<defs><linearGradient id="sweepGlow"><stop offset="0" stop-color="${p.bg}" stop-opacity="0"/><stop offset=".5" stop-color="${p.squares[4]}" stop-opacity=".55"/><stop offset="1" stop-color="${p.bg}" stop-opacity="0"/></linearGradient></defs>${avatarSvg(p)}<text x="650" y="72" class="muted">HELLO, WORLD / PROFILE README</text>${random}${name}<rect class="sweep" x="650" y="112" width="90" height="92" fill="url(#sweepGlow)" opacity=".3"/>${roleSvg}<text x="650" y="${roleLines.length>1?330:300}" class="muted" font-size="16">⌖  ${esc(cfg.location)}</text><text x="650" y="375" class="muted">OPEN SOURCE · BUILDING IN PUBLIC</text>`;
 });
