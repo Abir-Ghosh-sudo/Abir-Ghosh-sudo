@@ -5,15 +5,8 @@
 
 <div align="center">
 
-# 👋 Hey, I'm Abir Ghosh
 
-### AI & Backend Developer | Student | Open-Source Enthusiast
 
-<a href="https://github.com/Abir-Ghosh-sudo"><img src="https://komarev.com/ghpvc/?username=Abir-Ghosh-sudo&style=for-the-badge&color=8b1e2d&label=PROFILE+VIEWS" alt="Profile views"/></a>
-<a href="https://github.com/Abir-Ghosh-sudo?tab=followers"><img src="https://img.shields.io/github/followers/Abir-Ghosh-sudo?style=for-the-badge&color=8b1e2d&label=FOLLOWERS" alt="Followers"/></a>
-
-<a href="https://linkedin.com/in/abir-ghosh-b17755391"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://instagram.com/_abirghosh__"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 
 </div>
 
