@@ -3,9 +3,6 @@
   <img alt="Abir-Ghosh" src="art/header-light.svg">
 </picture>
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=F0788D&center=true&vCenter=true&width=850&lines=AI+%26+Backend+Developer;Python+%7C+FastAPI+%7C+PyTorch;Building+open-source+projects" alt="Animated typing introduction"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Abir--Ghosh--sudo-181717?style=flat-square&logo=github)](https://github.com/Abir-Ghosh-sudo)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/abir-ghosh-b17755391)
