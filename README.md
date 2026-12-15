@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/header-dark.svg">
+  <img alt="Abir-Ghosh" src="art/header-light.svg">
+</picture>
+
 <div align="center">
 
 # 👋 Hey, I'm Abir Ghosh
