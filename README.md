@@ -95,10 +95,10 @@ Currently, I'm focused on expanding my knowledge, working on personal projects, 
 ## 📊 GitHub Analytics
 
 <div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Abir-Ghosh-sudo&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
+<img width="49%" src="https://gitshine.com/api?username=Abir-Ghosh-sudo&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
 <img width="49%" src="https://streak-stats.demolab.com?user=Abir-Ghosh-sudo&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 <br/>
-<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abir-Ghosh-sudo&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+<img width="42%" src="https://gitshine.com/api/top-langs/?username=Abir-Ghosh-sudo&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
 </div>
 
 ---
