@@ -93,12 +93,19 @@ I enjoy exploring programming languages, developing projects, and continuously i
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Abir-Ghosh-sudo&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Abir-Ghosh-sudo&show_icons=true&theme=tokyonight&hide_border=true&hide=rank" alt="GitHub statistics" width="49%"/>
 <img src="https://streak-stats.demolab.com?user=Abir-Ghosh-sudo&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="49%"/>
 
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Abir-Ghosh-sudo&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Most used programming languages" width="50%"/>
-
-<img src="https://gitshine.com/graph?username=Abir-Ghosh-sudo&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="96%"/>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Abir-Ghosh-sudo&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Most used programming languages" width="100%"/>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://gitshine.com/graph?username=Abir-Ghosh-sudo&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%"/>
+    </td>
+  </tr>
+</table>
 
 </div>
 
