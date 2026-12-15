@@ -102,7 +102,7 @@ I enjoy exploring programming languages, developing projects, and continuously i
       <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Abir-Ghosh-sudo&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Most used programming languages" width="100%"/>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="https://gitshine.com/graph?username=Abir-Ghosh-sudo&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%"/>
+      <img src="https://gitshine.com/graph?username=Abir-Ghosh-sudo&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" height="270"/>
     </td>
   </tr>
 </table>
