@@ -28,21 +28,6 @@ I enjoy exploring programming languages, developing projects, and continuously i
 
 > **Always learning. Always building. Always curious.** 🚀
 
-## 🚀 Featured Projects
-
-<div align="center">
-
-| Project | What I'm building |
-|:--|:--|
-| [**NEXORA**](https://github.com/Abir-Ghosh-sudo/NEXORA) | A universal developer platform and operating-system experience. Currently in early foundation development. |
-| [**Z-yron**](https://github.com/Abir-Ghosh-sudo/Z-yron) | An authorized security-assessment platform with policy-governed agent workflows. Early foundation stage. |
-| [**KrishiMitra-AI**](https://github.com/Abir-Ghosh-sudo/KrishiMitra-AI) | A WhatsApp-first, multilingual AI agricultural advisory platform. |
-| [**LATTOS**](https://github.com/Abir-Ghosh-sudo/LATTOS-Enterprise-AI) | An enterprise AI knowledge workspace for document intelligence and evidence-grounded RAG chat. |
-| [**FORGEX**](https://github.com/Abir-Ghosh-sudo/FORGEX) | A terminal-first autonomous AI coding agent. |
-| [**FraudGraph-Agent**](https://github.com/Abir-Ghosh-sudo/FraudGraph-Agent) | An agentic fraud-investigation and next-best-action platform using graph intelligence. |
-
-</div>
-
 ## 🧰 Tech Stack
 
 **Languages**
@@ -111,7 +96,9 @@ I enjoy exploring programming languages, developing projects, and continuously i
 <img src="https://github-readme-stats.vercel.app/api?username=Abir-Ghosh-sudo&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" width="49%"/>
 <img src="https://streak-stats.demolab.com?user=Abir-Ghosh-sudo&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="49%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abir-Ghosh-sudo&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used programming languages" width="50%"/>
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Abir-Ghosh-sudo&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Most used programming languages" width="50%"/>
+
+<img src="https://gitshine.com/graph?username=Abir-Ghosh-sudo&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="96%"/>
 
 </div>
 
