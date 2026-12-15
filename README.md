@@ -93,10 +93,17 @@ Currently, I'm focused on expanding my knowledge, working on personal projects, 
 ## 📊 GitHub Analytics
 
 <div align="center">
-<img width="49%" src="https://gitshine.com/api?username=Abir-Ghosh-sudo&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-<img width="49%" src="https://streak-stats.demolab.com?user=Abir-Ghosh-sudo&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-<br/>
-<img width="42%" src="https://gitshine.com/api/top-langs/?username=Abir-Ghosh-sudo&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+
+<img src="https://www.gitskins.com/api/section/stats?username=Abir-Ghosh-sudo&theme=cyber&style=aura" alt="Live GitHub stats" width="88%"/>
+
+<img src="https://www.gitskins.com/api/section/heatmap?username=Abir-Ghosh-sudo&theme=divine&style=aura" alt="GitHub contribution heatmap" width="88%"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abir-Ghosh-sudo/Abir-Ghosh-sudo/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abir-Ghosh-sudo/Abir-Ghosh-sudo/output/github-contribution-grid-snake.svg"/>
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Abir-Ghosh-sudo/Abir-Ghosh-sudo/output/github-contribution-grid-snake.svg" width="100%"/>
+</picture>
+
 </div>
 
 ---
