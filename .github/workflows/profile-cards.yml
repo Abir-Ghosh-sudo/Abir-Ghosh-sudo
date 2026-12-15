@@ -1,0 +1,45 @@
+name: Build animated profile cards
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "profile-cards-source.tar.gz.b64"
+      - "profile/config.json"
+      - "profile/fetch.mjs"
+      - "profile/render.mjs"
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Restore profile card source
+        run: |
+          base64 -d profile-cards-source.tar.gz.b64 > profile-cards-source.tar.gz
+          tar -xzf profile-cards-source.tar.gz --strip-components=1
+          rm profile-cards-source.tar.gz profile-cards-source.tar.gz.b64
+      - run: npm install --no-audit --no-fund
+      - name: Fetch GitHub data
+        run: npm run fetch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: npm run render
+      - name: Commit generated profile
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(profile): refresh animated SVG cards"
+            git push
+          fi
