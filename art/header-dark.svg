@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Abir Ghosh — AI and Backend Developer</title>
+<desc id="desc">Dark geometric banner with square pixel accents.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#100d12"/><stop offset="1" stop-color="#211219"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e05b72"/><stop offset="1" stop-color="#ff9a8b"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d8a2a6" stroke-opacity=".11"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="24" fill="url(#bg)"/><rect width="1200" height="300" rx="24" fill="url(#grid)"/>
+<g fill="url(#accent)" opacity=".95"><rect x="1000" y="52" width="28" height="28" rx="5"/><rect x="1036" y="88" width="28" height="28" rx="5" opacity=".7"/><rect x="1072" y="52" width="28" height="28" rx="5" opacity=".5"/><rect x="1108" y="88" width="28" height="28" rx="5" opacity=".35"/><rect x="1000" y="124" width="28" height="28" rx="5" opacity=".55"/><rect x="1072" y="160" width="28" height="28" rx="5" opacity=".7"/><rect x="1144" y="52" width="28" height="28" rx="5" opacity=".3"/></g>
+<rect x="64" y="65" width="7" height="170" rx="3.5" fill="url(#accent)"/>
+<text x="100" y="142" fill="#fff4f1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="750" letter-spacing="-1.5">ABIR GHOSH</text>
+<text x="103" y="190" fill="#e9a6aa" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="600" letter-spacing="2">AI &amp; BACKEND DEVELOPER</text>
+<text x="103" y="229" fill="#c7aeb1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Building useful things with code · Kolkata, India</text>
+<path d="M100 252H460" stroke="#69434c" stroke-width="2" stroke-linecap="round"/>
+</svg>
