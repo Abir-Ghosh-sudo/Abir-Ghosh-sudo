@@ -3,12 +3,11 @@
   <img alt="Abir-Ghosh" src="art/header-light.svg">
 </picture>
 
-<div align="center">
-[![GitHub](https://img.shields.io/badge/GitHub-Abir--Ghosh--sudo-181717?style=flat-square&logo=github)](https://github.com/Abir-Ghosh-sudo)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/abir-ghosh-b17755391)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/_abirghosh__)
-
-</div>
+<p align="center">
+  <a href="https://github.com/Abir-Ghosh-sudo"><img src="https://img.shields.io/badge/GitHub-Abir--Ghosh--sudo-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://linkedin.com/in/abir-ghosh-b17755391"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://instagram.com/_abirghosh__"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
+</p>
 
 ---
 
