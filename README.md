@@ -95,10 +95,10 @@ I enjoy exploring programming languages, developing projects, and continuously i
 <table>
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abir-Ghosh-sudo&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" alt="Most Used Programming Languages" width="100%"/>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abir-Ghosh-sudo&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" alt="Most Used Languages" width="100%"/>
     </td>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Abir-Ghosh-sudo&theme=tokyo-night&hide_border=true&area=true&height=300&width=600" alt="GitHub Contribution Activity Graph" width="100%"/>
+      <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abir-Ghosh-sudo&theme=tokyo-night&hide_border=true&area=true&height=350&custom_title=GitHub%20Contribution%20Activity" alt="GitHub Activity Graph" width="100%"/>
     </td>
   </tr>
 </table>
