@@ -1,19 +1,23 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="art/header-dark.svg">
   <img alt="Abir Ghosh" src="art/header-light.svg" width="100%">
-</picture><div align="center"><a href="https://github.com/Abir-Ghosh-sudo">GitHub</a> ·
-<a href="https://linkedin.com/in/abir-ghosh-b17755391">LinkedIn</a> ·
-<a href="https://instagram.com/_abirghosh__">Instagram</a>
+</picture><p align="center">
+  <a href="https://github.com/Abir-Ghosh-sudo">GitHub</a> ·
+  <a href="https://linkedin.com/in/abir-ghosh-b17755391">LinkedIn</a> ·
+  <a href="https://instagram.com/_abirghosh__">Instagram</a>
+</p>---
 
-</div>---
+"./whoami"
 
-<div align="center">abir@github:~$ whoami
+abir@github:~$ whoami
 
 Abir Ghosh
 
 "AI/ML & Backend Developer | Python Enthusiast | Building Intelligent Systems"
 
-</div>"./about"
+Information Technology student at Narula Institute of Technology.
+
+"./about"
 
 Hey, I'm Abir Ghosh, an Information Technology student passionate about software engineering, backend development, and artificial intelligence.
 
@@ -28,44 +32,51 @@ Always learning. Always building.
 
 "./focus"
 
-<div align="center">"artificial intelligence"   "machine learning"
+"artificial intelligence" · "machine learning"
 
-"backend development"   "generative AI"
+"backend engineering" · "generative AI"
 
-"agentic AI"   "LLM applications"
+"agentic AI" · "LLM applications"
 
-"software engineering"   "open source"
+"software engineering" · "open source"
 
-</div>"./stack"
+"./stack"
 
 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts,html,css" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts,html,css" alt="Languages"/>
 </p>Backend & Frameworks
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django,nextjs,tailwind" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django,nextjs,tailwind" alt="Backend and Frameworks"/>
 </p>AI & Data Science
 
 <p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,numpy,sklearn" />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,numpy,sklearn" alt="AI and Data Science"/>
 </p>Databases & Infrastructure
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,redis,docker,linux" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,redis,docker,linux" alt="Databases and Infrastructure"/>
 </p>Developer Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,bash,cmake" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,bash,cmake" alt="Developer Tools"/>
 </p>"./activity"
 
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Abir-Ghosh-sudo&theme=github-dark&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Activity"/></div>---
+<div align="center"><a href="https://gitbanners.com/Abir-Ghosh-sudo">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitbanners.com/Abir-Ghosh-sudo.svg?theme=github-dark">
+    <img src="https://gitbanners.com/Abir-Ghosh-sudo.svg?theme=github-light" width="100%" alt="GitHub Contribution Overview"/>
+  </picture>
+</a></div>---
 
-<div align="center"><a href="https://github.com/Abir-Ghosh-sudo">GitHub</a> ·
-<a href="https://linkedin.com/in/abir-ghosh-b17755391">LinkedIn</a> ·
-<a href="https://instagram.com/_abirghosh__">Instagram</a>
-
-<img src="https://komarev.com/ghpvc/?username=Abir-Ghosh-sudo&style=flat-square&color=64748b" alt="Profile Views"/>Building the future, one commit at a time.
-
-</div>
+<p align="center">
+  <a href="https://github.com/Abir-Ghosh-sudo">GitHub</a> ·
+  <a href="https://linkedin.com/in/abir-ghosh-b17755391">LinkedIn</a> ·
+  <a href="https://instagram.com/_abirghosh__">Instagram</a>
+</p><p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Abir-Ghosh-sudo&style=flat-square&color=64748b" alt="Profile Views"/>
+</p><p align="center">
+  <i>Building the future, one commit at a time.</i>
+</p>
