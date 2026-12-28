@@ -1,38 +1,36 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="art/header-dark.svg">
   <img alt="Abir Ghosh" src="art/header-light.svg" width="100%">
-</picture><div align="center">""GitHub" (https://img.shields.io/badge/GitHub-Abir--Ghosh--sudo-181717?style=flat-square&logo=github)" (https://github.com/Abir-Ghosh-sudo)
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)" (https://linkedin.com/in/abir-ghosh-b17755391)
-""Instagram" (https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram)" (https://instagram.com/_abirghosh__)
+</picture><div align="center"><a href="https://github.com/Abir-Ghosh-sudo">GitHub</a> ·
+<a href="https://linkedin.com/in/abir-ghosh-b17755391">LinkedIn</a> ·
+<a href="https://instagram.com/_abirghosh__">Instagram</a>
 
 </div>---
 
-<div align="center">"abir@developer:~$ whoami"
+<div align="center">abir@github:~$ whoami
 
 Abir Ghosh
 
-"software developer / AI enthusiast / problem solver"
-
-"student @ Narula Institute of Technology"
+"AI/ML & Backend Developer | Python Enthusiast | Building Intelligent Systems"
 
 </div>"./about"
 
 Hey, I'm Abir Ghosh, an Information Technology student passionate about software engineering, backend development, and artificial intelligence.
 
-I enjoy exploring new technologies, solving problems, and building things that turn ideas into reality.
+I enjoy exploring technologies, solving problems, and building practical software.
 
-- Exploring AI, Machine Learning & Generative AI.
-- Building backend systems, APIs & intelligent applications.
-- Learning about LLMs, RAG, MCP & Agentic AI.
-- Interested in open-source development and software engineering.
+- AI, Machine Learning & Generative AI
+- Backend Engineering & API Development
+- LLMs, RAG, MCP & Agentic AI
+- Software Engineering & Open Source
 
-«Always learning. Always experimenting. Always building.»
+Always learning. Always building.
 
 "./focus"
 
 <div align="center">"artificial intelligence"   "machine learning"
 
-"backend engineering"   "generative AI"
+"backend development"   "generative AI"
 
 "agentic AI"   "LLM applications"
 
@@ -43,33 +41,31 @@ I enjoy exploring new technologies, solving problems, and building things that t
 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts,html,css" alt="Programming Languages"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts,html,css" />
 </p>Backend & Frameworks
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django,nextjs,tailwind" alt="Backend and Frameworks"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django,nextjs,tailwind" />
 </p>AI & Data Science
 
 <p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,numpy,sklearn" alt="AI and Data Science"/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,numpy,sklearn" />
 </p>Databases & Infrastructure
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,redis,docker,linux" alt="Databases and Infrastructure"/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,redis,docker,linux" />
 </p>Developer Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,bash,cmake" alt="Developer Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,bash,cmake" />
 </p>"./activity"
 
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=Abir-Ghosh-sudo&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" alt="GitHub Stats"/><img width="49%" src="https://streak-stats.demolab.com?user=Abir-Ghosh-sudo&theme=tokyonight&hide_border=true" alt="GitHub Streak"/><img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abir-Ghosh-sudo&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/></div>Contribution Graph
+<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Abir-Ghosh-sudo&theme=github-dark&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Activity"/></div>---
 
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Abir-Ghosh-sudo&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph"/></div>"./connect"
+<div align="center"><a href="https://github.com/Abir-Ghosh-sudo">GitHub</a> ·
+<a href="https://linkedin.com/in/abir-ghosh-b17755391">LinkedIn</a> ·
+<a href="https://instagram.com/_abirghosh__">Instagram</a>
 
-<div align="center">""LinkedIn" (https://img.shields.io/badge/LinkedIn-Abir_Ghosh-0A66C2?style=flat-square&logo=linkedin)" (https://linkedin.com/in/abir-ghosh-b17755391)
-""Instagram" (https://img.shields.io/badge/Instagram-_abirghosh__-E4405F?style=flat-square&logo=instagram)" (https://instagram.com/_abirghosh__)
-""GitHub" (https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github)" (https://github.com/Abir-Ghosh-sudo)
-
-<img src="https://komarev.com/ghpvc/?username=Abir-Ghosh-sudo&style=flat-square&color=blue" alt="Profile Views"/>"Building the future, one commit at a time."
+<img src="https://komarev.com/ghpvc/?username=Abir-Ghosh-sudo&style=flat-square&color=64748b" alt="Profile Views"/>Building the future, one commit at a time.
 
 </div>
